@@ -1,13 +1,13 @@
 {
   "format_version": 1,
   "catalog": "externpro/wxWidgets",
-  "pins_sha256": "03da983494015b564059e71b6f9d2d04afb09a3aeab792d60926db9ed8758063",
+  "pins_sha256": "d00d45186cdc41dcfa06ed09467470a297546cace69fcee56552975684d25ff5",
   "aliases": {"BZip2": "bzip2", "Boost": "boost", "CURL": "curl", "Ceres": "ceres-solver", "EXPAT": "libexpat", "Eigen3": "eigen", "GEOS": "geos", "GLEW": "glew", "GTest": "googletest", "HDF5": "hdf5", "Jasper": "jasper", "LibSSH2": "libssh2", "Libssh2": "libssh2", "Lua": "lua", "OpenSSL": "openssl", "Patch": "patch", "Protobuf": "protobuf", "ZLIB": "zlib", "wx": "wxWidgets", "wxwidgets": "wxWidgets"},
   "nodes": {
     "wxWidgets": {"repo": "github.com/externpro/wxWidgets", "tag": "xpv3.1.0.9", "manifest_sha256": "86ceef17fc83b6bca577f2aa8290f0b51388706381e63d13101bafd99c8cc14c", "origin": "catalog", "desc": "Cross-Platform C++ GUI Library", "license": "[wxWindows](https://wxwidgets.org/about/licence/ 'essentially LGPL with an exception')", "web": "http://wxwidgets.org/", "upstream": "github.com/wxWidgets/wxWidgets", "xpdiff": "intro[msw], native[unix]", "base": "v3.1.0"},
-    "OpenGL": {"repo": "github.com/externpro/OpenGL", "tag": "xpv1.0.1", "manifest_sha256": "6cc41479a736f2354390aaa7fdf0ba0987c8675c1aa2ccbec730ea6454583769", "origin": "catalog", "desc": "Finds the OpenGL and OpenGL Utility Library (GLU)", "license": "[SGI-OpenGL](https://spdx.org/licenses/SGI-OpenGL.html 'SGI OpenGL License')", "web": "https://cmake.org/cmake/help/latest/module/FindOpenGL.html", "xpdiff": "bin", "base": "v0"}
+    "OpenGL": {"repo": "github.com/externpro/OpenGL", "tag": "xpv1.0.2", "manifest_sha256": "d0afdad857c3ddbae76270a735154405bc92cbfe9e503fcd47831ffd5f8a7376", "origin": "override", "catalog_spec": {"repo": "github.com/externpro/OpenGL", "tag": "xpv1.0.1", "manifest_sha256": "6cc41479a736f2354390aaa7fdf0ba0987c8675c1aa2ccbec730ea6454583769"}, "desc": "Finds the OpenGL and OpenGL Utility Library (GLU)", "license": "[SGI-OpenGL](https://spdx.org/licenses/SGI-OpenGL.html 'SGI OpenGL License')", "web": "https://cmake.org/cmake/help/latest/module/FindOpenGL.html", "xpdiff": "bin", "base": "v0"}
   },
   "edges": [
-    {"dependent": "wxWidgets", "dependency": "OpenGL", "kind": "pvt_dep", "expected": {"repo": "github.com/externpro/OpenGL", "tag": "xpv1.0.1", "manifest_sha256": "6cc41479a736f2354390aaa7fdf0ba0987c8675c1aa2ccbec730ea6454583769"}, "mismatch": false}
+    {"dependent": "wxWidgets", "dependency": "OpenGL", "kind": "pvt_dep", "expected": {"repo": "github.com/externpro/OpenGL", "tag": "xpv1.0.2", "manifest_sha256": "d0afdad857c3ddbae76270a735154405bc92cbfe9e503fcd47831ffd5f8a7376"}, "mismatch": false}
   ]
 }
